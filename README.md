@@ -12,6 +12,19 @@ Evaluation of Google DeepMind's **CellGemma (`google/cellgemma-e4b`)** perturbat
 
 Each folder contains its own `README.md`, `RESULTS.md`, `code/` (including `00_download_data.sh` and `cellgemmaRun.py`), `data/raw/`, `data/prepared/`, and `results/`.
 
+## Summary Figures
+
+Generated from the evaluated outputs using [`figures/generate_substack_figures.py`](./figures/generate_substack_figures.py):
+
+![Study 1: CellGemma vs. Zub et al. (2015)](./figures/fig1_zub2015_melphalan_evaluation.png)
+
+![Across All Three Studies: Out-of-Distribution Failure to In-Distribution Signal](./figures/fig2_cross_paper_correspondence.png)
+
+```bash
+module load matplotlib/3.9.2-gfbf-2024a
+python3 figures/generate_substack_figures.py
+```
+
 ## Shared HPC Environment Setup (Sigma2 Saga / Apptainer)
 
 ### 1. Build the Apptainer Container (`environment/cellgemma.def`)
