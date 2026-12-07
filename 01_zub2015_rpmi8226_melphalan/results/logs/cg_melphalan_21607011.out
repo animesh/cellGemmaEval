@@ -1,0 +1,40 @@
+Starting job 21607011 on gpu-12-6 on Saga at Thu Dec 3 08:59:01 CET 2026
+
+Job ID : 21607011
+Node   : gpu-12-6
+Date   : Thu Dec  3 08:59:01 AM CET 2026
+GPU    : NVIDIA A100-SXM4-80GB, 81920 MiB
+Loading CellGemma on GPU...
+Loaded on cuda:0.
+  [sens_melphalan_5uM_tahoe] seed=1: +2048 up, -2046 down (582.5s)
+  [sens_melphalan_5uM_tahoe] seed=2: +2048 up, -2048 down (568.5s)
+  [sens_melphalan_5uM_tahoe] seed=3: +2048 up, -2048 down (569.5s)
+Saved sens_melphalan_5uM_tahoe_ensemble.tsv (mean replicate residual r=0.005687915283522878)
+  [sens_melphalan_50uM_tahoe] seed=1: +2048 up, -2048 down (569.9s)
+  [sens_melphalan_50uM_tahoe] seed=2: +2048 up, -2048 down (569.8s)
+  [sens_melphalan_50uM_tahoe] seed=3: +4027 up, -69 down (569.4s)
+Saved sens_melphalan_50uM_tahoe_ensemble.tsv (mean replicate residual r=0.008909410708413626)
+
+Job 21607011 consumed 8.0 billing hours from project nn9036k.
+
+Submitted 2026-12-03T08:13:59; waited 45.0 minutes in the queue after becoming eligible to run.
+
+Requested wallclock time: 60.0 minutes
+Elapsed wallclock time:   1.0 hours
+
+Job timed out.
+
+Task and CPU statistics:
+ID              CPUs  Tasks  CPU util                Start  Elapsed  Exit status
+21607011           4            0.0 %  2026-12-03T08:59:00    1.0 h  0
+21607011.batch     4      1    24.6 %  2026-12-03T08:59:00    1.0 h  Signal 15
+
+Used CPU time:   59.2 CPU minutes
+Unused CPU time: 3.0 CPU hours
+
+Memory statistics, in GiB:
+ID               Alloc   Usage
+21607011          48.0        
+21607011.batch    48.0    16.9
+
+Job 21607011 completed at Thu Dec 3 09:59:11 CET 2026

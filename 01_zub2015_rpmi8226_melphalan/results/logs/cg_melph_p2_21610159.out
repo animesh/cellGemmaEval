@@ -1,0 +1,40 @@
+Starting job 21610159 on gpu-12-7 on Saga at Thu Dec 3 09:24:50 CET 2026
+
+Job ID : 21610159
+Node   : gpu-12-7
+Date   : Thu Dec  3 09:24:50 AM CET 2026
+GPU    : NVIDIA A100-SXM4-80GB, 81920 MiB
+Loading CellGemma on GPU (part 2: l1000 + LR5)...
+Loaded on cuda:0.
+  [sens_melphalan_5uM_l1000] seed=1: +1624 up, -1829 down (582.9s)
+  [sens_melphalan_5uM_l1000] seed=2: +2019 up, -2043 down (580.6s)
+  [sens_melphalan_5uM_l1000] seed=3: +1819 up, -1475 down (580.3s)
+Saved sens_melphalan_5uM_l1000_ensemble.tsv (mean replicate residual r=0.13205447675534523)
+  [res_lr5_melphalan_50uM_tahoe] seed=1: +2546 up, -1550 down (581.2s)
+  [res_lr5_melphalan_50uM_tahoe] seed=2: +2048 up, -2048 down (580.4s)
+Saved res_lr5_melphalan_50uM_tahoe_ensemble.tsv (mean replicate residual r=0.21597391999002122)
+PART 2 COMPLETE.
+
+Job 21610159 consumed 6.6 billing hours from project nn9036k.
+
+Submitted 2026-12-03T09:22:50; waited 2.0 minutes in the queue after becoming eligible to run.
+
+Requested wallclock time: 1.5 hours
+Elapsed wallclock time:   49.3 minutes
+
+Job exited normally.
+
+Task and CPU statistics:
+ID              CPUs  Tasks  CPU util                Start   Elapsed  Exit status
+21610159           4            0.0 %  2026-12-03T09:24:50  2959.0 s  0
+21610159.batch     4      1    24.6 %  2026-12-03T09:24:50  2959.0 s  0
+
+Used CPU time:   48.5 CPU minutes
+Unused CPU time: 2.5 CPU hours
+
+Memory statistics, in GiB:
+ID               Alloc   Usage
+21610159          48.0        
+21610159.batch    48.0    16.8
+
+Job 21610159 completed at Thu Dec 3 10:14:09 CET 2026

@@ -1,0 +1,40 @@
+{
+  "cond": "cd14_TNF",
+  "temp": 0.0,
+  "M": 1,
+  "elapsed_sec": 285.0,
+  "run_name": "p4_cd14_TNF_T00_M1",
+  "n_draws": 1,
+  "mean_pairwise_residual_r": null,
+  "draws": [
+    {
+      "draw": 1,
+      "n_up": 1018,
+      "n_down": 1024,
+      "top_up": [
+        "IFI30",
+        "TYROBP",
+        "RGL1",
+        "MFSD1",
+        "CDV3",
+        "RBM25",
+        "AKAP9",
+        "PPP1R21",
+        "MT-ND1",
+        "PDXDC1"
+      ],
+      "top_down": [
+        "EEF2",
+        "MYH9",
+        "JUNB",
+        "GAPDH",
+        "ITGB2",
+        "CDC42",
+        "PLEC",
+        "APOBR",
+        "S100A9",
+        "MSN"
+      ]
+    }
+  ]
+}

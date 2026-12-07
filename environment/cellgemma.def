@@ -1,0 +1,31 @@
+Bootstrap: docker
+From: python:3.12-slim
+
+%arguments
+    PIP_CERT_PATH=""
+
+%labels
+    Author ash022
+    Description Apptainer image for Google DeepMind CellGemma (google/cellgemma-e4b)
+
+%environment
+    export PYTHONUNBUFFERED=1
+    export PIP_NO_CACHE_DIR=1
+
+%post
+    if [ -n "{{ PIP_CERT_PATH }}" ] && [ -f "{{ PIP_CERT_PATH }}" ]; then
+        export PIP_CERT="{{ PIP_CERT_PATH }}"
+        export SSL_CERT_FILE="{{ PIP_CERT_PATH }}"
+        export REQUESTS_CA_BUNDLE="{{ PIP_CERT_PATH }}"
+    fi
+    python3 -m pip install --no-cache-dir --upgrade pip
+    python3 -m pip install --no-cache-dir \
+        torch \
+        transformers \
+        accelerate \
+        safetensors \
+        huggingface_hub \
+        numpy
+
+%runscript
+    exec python3 "$@"

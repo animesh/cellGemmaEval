@@ -1,0 +1,40 @@
+Starting job 21688673 on gpu-12-1 on Saga at Sat Dec 5 10:38:34 CET 2026
+
+Loading CellGemma on GPU (Paper #1 Tuned Sweep)...
+Loaded on cuda:0.
+Saved p1_pmx_rich_T00_M1.tsv (n_draws=1, rep_r=None, avg_up=304, avg_dn=121)
+Saved p1_pmx_rich_T03_M5.tsv (n_draws=5, rep_r=0.8536271637633961, avg_up=285, avg_dn=117)
+Saved p1_pmx_rich_T07_M10.tsv (n_draws=10, rep_r=0.7638659220855962, avg_up=311, avg_dn=121)
+Saved p1_ms275_rich_T00_M1.tsv (n_draws=1, rep_r=None, avg_up=1024, avg_dn=1024)
+Saved p1_ms275_rich_T03_M5.tsv (n_draws=5, rep_r=0.6802846024507121, avg_up=556, avg_dn=631)
+Saved p1_ms275_rich_T07_M10.tsv (n_draws=10, rep_r=0.6216845847838148, avg_up=547, avg_dn=589)
+Saved p1_combo_rich_T00_M1.tsv (n_draws=1, rep_r=None, avg_up=182, avg_dn=121)
+Saved p1_combo_rich_T03_M5.tsv (n_draws=5, rep_r=0.7452872138261243, avg_up=221, avg_dn=113)
+Saved p1_combo_rich_T07_M10.tsv (n_draws=10, rep_r=0.7493077960445861, avg_up=237, avg_dn=121)
+Saved p1_pmx_rich_multicell10_T03.tsv (n_draws=10, rep_r=0.500165230970421, avg_up=292, avg_dn=92)
+Saved p1_ms275_rich_multicell10_T03.tsv (n_draws=10, rep_r=0.35648175854699155, avg_up=1104, avg_dn=940)
+PAPER #1 TUNED SWEEP COMPLETE.
+
+Job 21688673 consumed 5.4 billing hours from project nn9036k.
+
+Submitted 2026-12-05T10:38:33; waited 0.0 seconds in the queue after becoming eligible to run.
+
+Requested wallclock time: 2.0 hours
+Elapsed wallclock time:   40.5 minutes
+
+Job exited normally.
+
+Task and CPU statistics:
+ID              CPUs  Tasks  CPU util                Start   Elapsed  Exit status
+21688673           4            0.0 %  2026-12-05T10:38:33  2429.0 s  0
+21688673.batch     4      1    24.7 %  2026-12-05T10:38:33  2429.0 s  0
+
+Used CPU time:   40.0 CPU minutes
+Unused CPU time: 2.0 CPU hours
+
+Memory statistics, in GiB:
+ID               Alloc   Usage
+21688673          48.0        
+21688673.batch    48.0     2.4
+
+Job 21688673 completed at Sat Dec 5 11:19:02 CET 2026

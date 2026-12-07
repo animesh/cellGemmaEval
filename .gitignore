@@ -1,0 +1,14 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Temporary download / scratch files
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Apptainer images and large Hugging Face caches (keep outside repo)
+*.sif
+.cache/

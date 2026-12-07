@@ -1,0 +1,40 @@
+{
+  "cond": "pmx_rich",
+  "temp": 0.0,
+  "M": 1,
+  "elapsed_sec": 61.7,
+  "run_name": "p1_pmx_rich_T00_M1",
+  "n_draws": 1,
+  "mean_pairwise_residual_r": null,
+  "draws": [
+    {
+      "draw": 1,
+      "n_up": 304,
+      "n_down": 121,
+      "top_up": [
+        "TNIP1",
+        "HNRNPA1",
+        "NACA",
+        "RPL4",
+        "EEF1A1",
+        "GOLGA4",
+        "NPM1",
+        "EEF2",
+        "RPL23",
+        "HSP90AB1"
+      ],
+      "top_down": [
+        "VCL",
+        "ZBTB20",
+        "EGR1",
+        "CD55",
+        "OSMR",
+        "ZFP36L1",
+        "TFPI",
+        "ZC3H12C",
+        "RAI14",
+        "EXT1"
+      ]
+    }
+  ]
+}

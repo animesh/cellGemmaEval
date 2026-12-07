@@ -1,0 +1,44 @@
+Starting job 21628877 on gpu-12-6 on Saga at Thu Dec 3 11:20:40 CET 2026
+
+Loading CellGemma on GPU (Paper #4 CVID Parse PBMC)...
+Loaded on cuda:0.
+  [cd14_IFNG] seed=1: +2047 up, -2046 down (578.9s)
+  [cd14_IFNG] seed=2: +2048 up, -2046 down (580.5s)
+Saved cd14_IFNG_ensemble.tsv (rep r=0.4736901917323373)
+  [cd14_IFNA2] seed=1: +2047 up, -2048 down (580.9s)
+  [cd14_IFNA2] seed=2: +2047 up, -2047 down (578.1s)
+Saved cd14_IFNA2_ensemble.tsv (rep r=0.5653575625762591)
+  [cd14_TNF] seed=1: +3632 up, -415 down (575.4s)
+  [cd14_TNF] seed=2: +3813 up, -247 down (573.4s)
+Saved cd14_TNF_ensemble.tsv (rep r=0.43997559776377704)
+  [cd14_IFNG_TNF_combo] seed=1: +2046 up, -2047 down (573.6s)
+  [cd14_IFNG_TNF_combo] seed=2: +2048 up, -2043 down (575.9s)
+Saved cd14_IFNG_TNF_combo_ensemble.tsv (rep r=0.543810282579354)
+  [cd3_IFNG] seed=1: +3928 up, -135 down (573.1s)
+  [cd3_IFNG] seed=2: +2 up, -0 down (0.6s)
+Saved cd3_IFNG_ensemble.tsv (rep r=0.004846977406332334)
+PAPER #4 PREDICTIONS COMPLETE.
+
+Job 21628877 consumed 11.6 billing hours from project nn9036k.
+
+Submitted 2026-12-03T11:07:52; waited 12.8 minutes in the queue after becoming eligible to run.
+
+Requested wallclock time: 2.0 hours
+Elapsed wallclock time:   1.4 hours
+
+Job exited normally.
+
+Task and CPU statistics:
+ID              CPUs  Tasks  CPU util                Start  Elapsed  Exit status
+21628877           4            0.0 %  2026-12-03T11:20:40    1.4 h  0
+21628877.batch     4      1    24.8 %  2026-12-03T11:20:40    1.4 h  0
+
+Used CPU time:   1.4 CPU hours
+Unused CPU time: 4.4 CPU hours
+
+Memory statistics, in GiB:
+ID               Alloc   Usage
+21628877          48.0        
+21628877.batch    48.0     2.4
+
+Job 21628877 completed at Thu Dec 3 12:47:39 CET 2026

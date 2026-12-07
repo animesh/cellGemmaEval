@@ -1,0 +1,92 @@
+{
+  "condition": "a549_pmx_ms275_combo",
+  "perturbation_text": "Drug name: Pemetrexed\nDrug SMILES: C1=CC(=CC=C1CCC2=CNC3=C2C(=O)NC(=N3)N)C(=O)N[C@@H](CCC(=O)O)C(=O)O\nConcentration: 0.5 uM\nDrug name: Entinostat\nDrug SMILES: C1=CC=C(C(=C1)N)NC(=O)C2=CC=C(C=C2)CNC(=O)OCC3=CN=CC=C3\nConcentration: 5.0 uM",
+  "seeds": [
+    1,
+    2
+  ],
+  "total_elapsed_sec": 124.7,
+  "mean_pairwise_residual_r": 0.8189219978312897,
+  "replicates": [
+    {
+      "seed": 1,
+      "elapsed_sec": 63.6,
+      "n_up": 287,
+      "n_down": 162,
+      "top_up": [
+        "RPL4",
+        "RPL26",
+        "RPL23",
+        "RPL35A",
+        "NACA",
+        "NPM1",
+        "SKIC3",
+        "NAP1L1",
+        "PABPC1",
+        "UPP1",
+        "EEF1A1",
+        "RPL21",
+        "RPS6",
+        "BNIP3L",
+        "GOLGA4"
+      ],
+      "top_down": [
+        "VCL",
+        "PAPPA",
+        "SP100",
+        "CD55",
+        "PITPNC1",
+        "PLSCR1",
+        "EXT1",
+        "RHCG",
+        "DUSP16",
+        "PTGS2",
+        "ZBTB20",
+        "STAT1",
+        "PARP14",
+        "OSMR",
+        "TFPI"
+      ]
+    },
+    {
+      "seed": 2,
+      "elapsed_sec": 61.0,
+      "n_up": 283,
+      "n_down": 147,
+      "top_up": [
+        "EEF1A1",
+        "SMAD3",
+        "RPL4",
+        "NACA",
+        "PFKFB3",
+        "PABPC1",
+        "GOLGA4",
+        "NCL",
+        "PPP2R2A",
+        "SUPT5H",
+        "EPRS1",
+        "RPL23",
+        "SET",
+        "HNRNPA1",
+        "RPL26"
+      ],
+      "top_down": [
+        "VCL",
+        "PITPNC1",
+        "SP100",
+        "PTGS2",
+        "RHCG",
+        "CD55",
+        "EGR1",
+        "PLSCR1",
+        "PARP14",
+        "PAPPA",
+        "TFPI",
+        "EXT1",
+        "DUSP16",
+        "ZBTB20",
+        "TM4SF1"
+      ]
+    }
+  ]
+}

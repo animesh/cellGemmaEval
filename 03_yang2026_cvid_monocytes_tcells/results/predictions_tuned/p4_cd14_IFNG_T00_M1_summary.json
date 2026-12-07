@@ -1,0 +1,40 @@
+{
+  "cond": "cd14_IFNG",
+  "temp": 0.0,
+  "M": 1,
+  "elapsed_sec": 288.6,
+  "run_name": "p4_cd14_IFNG_T00_M1",
+  "n_draws": 1,
+  "mean_pairwise_residual_r": null,
+  "draws": [
+    {
+      "draw": 1,
+      "n_up": 1023,
+      "n_down": 1024,
+      "top_up": [
+        "CXCL10",
+        "CXCL9",
+        "GBP1",
+        "GBP5",
+        "TXN",
+        "HLA-DPA1",
+        "SLAMF7",
+        "CXCL11",
+        "IDO1",
+        "CALHM6"
+      ],
+      "top_down": [
+        "S100A9",
+        "TNFRSF1B",
+        "CD14",
+        "MYH9",
+        "VCAN",
+        "PABPC1",
+        "TKT",
+        "LRP1",
+        "CX3CR1",
+        "FCN1"
+      ]
+    }
+  ]
+}

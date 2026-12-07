@@ -1,0 +1,97 @@
+{
+  "condition": "res_lr5_melphalan_50uM_tahoe",
+  "dataset": "tahoe",
+  "concentration": "50.0 uM",
+  "smiles": "C1=CC(=CC=C1C[C@@H](C(=O)O)N)N(CCCl)CCCl",
+  "n_genes": 19720,
+  "seeds": [
+    1,
+    2
+  ],
+  "max_new_tokens": 8192,
+  "temperature": 0.7,
+  "total_elapsed_sec": 1161.7,
+  "mean_pairwise_residual_r": 0.21597391999002122,
+  "replicates": [
+    {
+      "seed": 1,
+      "elapsed_sec": 581.2,
+      "n_up": 2546,
+      "n_down": 1550,
+      "top_up": [
+        "HTATSF1",
+        "TPP2",
+        "MTG2",
+        "GFM1",
+        "CASP3",
+        "NUFIP2",
+        "IGF2R",
+        "B4GALT1",
+        "ATF6B",
+        "MIS18BP1",
+        "BRIP1",
+        "CD83",
+        "PTPRC",
+        "RAI2",
+        "SPN"
+      ],
+      "top_down": [
+        "RPS29",
+        "RPS27",
+        "RPS10",
+        "RPL41",
+        "EEF1A1",
+        "RPL27",
+        "RPL17",
+        "TMSB4X",
+        "RPSA",
+        "ACTB",
+        "RPS3",
+        "S100A4",
+        "PFN1",
+        "PCBP2",
+        "VIM"
+      ]
+    },
+    {
+      "seed": 2,
+      "elapsed_sec": 580.4,
+      "n_up": 2048,
+      "n_down": 2048,
+      "top_up": [
+        "MKI67",
+        "SCGB1D2",
+        "MAGEA3",
+        "INPP4B",
+        "AHSP",
+        "TXNIP",
+        "CCNL2",
+        "ZNF471",
+        "MT-ND4",
+        "MT-ND3",
+        "MT-ND4L",
+        "KRT5",
+        "MT-ATP6",
+        "EPHA4",
+        "PTPRC"
+      ],
+      "top_down": [
+        "S100A4",
+        "VIM",
+        "HSPA1B",
+        "EEF1A1",
+        "CYBA",
+        "RPS3",
+        "CAPNS1",
+        "HSPA1A",
+        "DNAJB1",
+        "DUSP1",
+        "RPS4X",
+        "YWHAZ",
+        "TNFAIP3",
+        "PLEK",
+        "HLA-E"
+      ]
+    }
+  ]
+}

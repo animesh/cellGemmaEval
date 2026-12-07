@@ -1,0 +1,40 @@
+{
+  "cond": "cd14_IFNG_TNF",
+  "temp": 0.0,
+  "M": 1,
+  "elapsed_sec": 286.6,
+  "run_name": "p4_cd14_IFNG_TNF_T00_M1",
+  "n_draws": 1,
+  "mean_pairwise_residual_r": null,
+  "draws": [
+    {
+      "draw": 1,
+      "n_up": 1024,
+      "n_down": 1024,
+      "top_up": [
+        "CXCL10",
+        "CXCL9",
+        "GBP1",
+        "TXN",
+        "GBP5",
+        "HLA-DPA1",
+        "SLAMF7",
+        "HLA-A",
+        "IFI30",
+        "CALHM6"
+      ],
+      "top_down": [
+        "S100A9",
+        "TNFRSF1B",
+        "CD14",
+        "MYH9",
+        "VCAN",
+        "TKT",
+        "PABPC1",
+        "CORO1A",
+        "TXNIP",
+        "CD93"
+      ]
+    }
+  ]
+}

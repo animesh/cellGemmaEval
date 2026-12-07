@@ -1,0 +1,156 @@
+{
+  "cond": "cd14_TNF",
+  "temp": 0.3,
+  "M": 5,
+  "elapsed_sec": 297.6,
+  "run_name": "p4_cd14_TNF_T03_M5",
+  "n_draws": 5,
+  "mean_pairwise_residual_r": 0.14800248271051852,
+  "draws": [
+    {
+      "draw": 1,
+      "n_up": 1022,
+      "n_down": 1023,
+      "top_up": [
+        "IFI30",
+        "TYROBP",
+        "MFSD1",
+        "SLC38A6",
+        "CDV3",
+        "AKAP9",
+        "PPP1R21",
+        "CHD9",
+        "ARRDC3",
+        "PIAS1"
+      ],
+      "top_down": [
+        "EEF2",
+        "MYH9",
+        "GAPDH",
+        "TNFRSF1B",
+        "S100A9",
+        "ITGB2",
+        "CDC42",
+        "PPT1",
+        "MSN",
+        "MNDA"
+      ]
+    },
+    {
+      "draw": 2,
+      "n_up": 1021,
+      "n_down": 1024,
+      "top_up": [
+        "TYROBP",
+        "IFI30",
+        "IFIT2",
+        "RSAD2",
+        "EPSTI1",
+        "IFI44L",
+        "PARP14",
+        "IFI44",
+        "OAS3",
+        "IFIH1"
+      ],
+      "top_down": [
+        "EEF2",
+        "MYH9",
+        "RPL8",
+        "CD93",
+        "JUNB",
+        "TPT1",
+        "EGR1",
+        "EIF4EBP2",
+        "GLIPR1",
+        "FOS"
+      ]
+    },
+    {
+      "draw": 3,
+      "n_up": 1021,
+      "n_down": 1023,
+      "top_up": [
+        "IFI30",
+        "TYROBP",
+        "RGL1",
+        "CTSB",
+        "MFSD1",
+        "CDV3",
+        "LACC1",
+        "MS4A6E",
+        "DMXL2",
+        "KIAA0232"
+      ],
+      "top_down": [
+        "EEF2",
+        "MYH9",
+        "JUNB",
+        "GAPDH",
+        "ITGB2",
+        "MNDA",
+        "MSN",
+        "S100A9",
+        "PLEC",
+        "MYD88"
+      ]
+    },
+    {
+      "draw": 4,
+      "n_up": 1958,
+      "n_down": 69,
+      "top_up": [
+        "IFI30",
+        "TYROBP",
+        "RGL1",
+        "MFSD1",
+        "CDV3",
+        "MT-ND1",
+        "CTSB",
+        "LACC1",
+        "MRC1",
+        "G3BP1"
+      ],
+      "top_down": [
+        "EEF2",
+        "MYH9",
+        "GAPDH",
+        "TNFRSF1B",
+        "CD93",
+        "MYO1F",
+        "CX3CR1",
+        "ALDH2",
+        "MNDA",
+        "JUNB"
+      ]
+    },
+    {
+      "draw": 5,
+      "n_up": 1023,
+      "n_down": 1023,
+      "top_up": [
+        "IFI30",
+        "TYROBP",
+        "IFIT2",
+        "RSAD2",
+        "IFI44",
+        "IFIT1",
+        "IFI44L",
+        "IFI27",
+        "EPSTI1",
+        "IFIT3"
+      ],
+      "top_down": [
+        "EEF2",
+        "MYH9",
+        "RPL8",
+        "EGR1",
+        "JUNB",
+        "TPT1",
+        "FOS",
+        "GLIPR1",
+        "PLEKHO2",
+        "EEF1A1"
+      ]
+    }
+  ]
+}

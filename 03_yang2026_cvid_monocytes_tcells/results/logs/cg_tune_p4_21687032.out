@@ -1,0 +1,41 @@
+Starting job 21687032 on gpu-12-1 on Saga at Sat Dec 5 09:37:33 CET 2026
+
+Loading CellGemma on GPU (Paper #4 Tuned Sweep)...
+Loaded on cuda:0.
+Aligned Parse baseline (scale=1.713): nonzero mean=1.4302 (decoder target=1.4302)
+Saved p4_cd14_IFNG_T00_M1.tsv (n_draws=1, rep_r=None, avg_up=1023, avg_dn=1024)
+Saved p4_cd14_IFNG_T03_M5.tsv (n_draws=5, rep_r=0.4854785231630029, avg_up=1024, avg_dn=1024)
+Saved p4_cd14_IFNG_T07_M10.tsv (n_draws=10, rep_r=0.4485637652248415, avg_up=986, avg_dn=926)
+Saved p4_cd14_TNF_T00_M1.tsv (n_draws=1, rep_r=None, avg_up=1018, avg_dn=1024)
+Saved p4_cd14_TNF_T03_M5.tsv (n_draws=5, rep_r=0.14800248271051852, avg_up=1209, avg_dn=832)
+Saved p4_cd14_TNF_T07_M10.tsv (n_draws=10, rep_r=0.15221403067872508, avg_up=1507, avg_dn=532)
+Saved p4_cd14_IFNG_TNF_T00_M1.tsv (n_draws=1, rep_r=None, avg_up=1024, avg_dn=1024)
+Saved p4_cd14_IFNG_TNF_T03_M5.tsv (n_draws=5, rep_r=0.5034478751737319, avg_up=1024, avg_dn=1023)
+Saved p4_cd14_IFNG_TNF_T07_M10.tsv (n_draws=10, rep_r=0.47444182403539475, avg_up=1024, avg_dn=1024)
+Saved p4_cd14_TRIPLE_T03_M5.tsv (n_draws=5, rep_r=0.5442101864248932, avg_up=1024, avg_dn=1024)
+Saved p4_cd14_TRIPLE_T07_M5.tsv (n_draws=5, rep_r=0.5095649104773461, avg_up=1023, avg_dn=1024)
+PAPER #4 TUNED SWEEP COMPLETE.
+
+Job 21687032 consumed 9.4 billing hours from project nn9036k.
+
+Submitted 2026-12-05T09:37:32; waited 1.0 seconds in the queue after becoming eligible to run.
+
+Requested wallclock time: 2.0 hours
+Elapsed wallclock time:   1.2 hours
+
+Job exited normally.
+
+Task and CPU statistics:
+ID              CPUs  Tasks  CPU util                Start  Elapsed  Exit status
+21687032           4            0.0 %  2026-12-05T09:37:33    1.2 h  0
+21687032.batch     4      1    24.6 %  2026-12-05T09:37:33    1.2 h  0
+
+Used CPU time:   1.2 CPU hours
+Unused CPU time: 3.5 CPU hours
+
+Memory statistics, in GiB:
+ID               Alloc   Usage
+21687032          48.0        
+21687032.batch    48.0    16.9
+
+Job 21687032 completed at Sat Dec 5 10:47:46 CET 2026

@@ -1,0 +1,51 @@
+{
+  "condition": "a549_ung_ko",
+  "perturbation_text": "Gene knockdown: UNG\nUNG functional RPA2\nUNG functional DCAF1\nUNG functional APEX1\nUNG functional SMUG1\nUNG functional DDB1\nUNG functional LIG1\nUNG functional AICDA\nUNG functional TDG\nUNG functional REV1\nUNG functional XRCC1\nUNG functional POLQ\nUNG functional POLB\nUNG functional OGG1\nUNG functional F",
+  "seeds": [
+    1
+  ],
+  "total_elapsed_sec": 581.1,
+  "mean_pairwise_residual_r": null,
+  "replicates": [
+    {
+      "seed": 1,
+      "elapsed_sec": 581.0,
+      "n_up": 2048,
+      "n_down": 2048,
+      "top_up": [
+        "NRIP1",
+        "MT1X",
+        "MT2A",
+        "EEF2",
+        "SPTBN1",
+        "TNIP1",
+        "PLOD2",
+        "RB1CC1",
+        "PFKFB3",
+        "ADM",
+        "BTG1",
+        "HNRNPA1",
+        "RND3",
+        "BNIP3L",
+        "PCBP2"
+      ],
+      "top_down": [
+        "IGFBP4",
+        "MAML3",
+        "IGF1R",
+        "SMAD2",
+        "ZFHX3",
+        "MKLN1",
+        "SRGAP1",
+        "MT-ND4",
+        "ZBTB20",
+        "ZC3H12C",
+        "SLC7A11",
+        "EGR1",
+        "TM4SF1",
+        "P3H2",
+        "GNB1"
+      ]
+    }
+  ]
+}

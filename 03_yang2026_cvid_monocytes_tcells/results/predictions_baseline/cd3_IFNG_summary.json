@@ -1,0 +1,62 @@
+{
+  "condition": "cd3_IFNG",
+  "seeds": [
+    1,
+    2
+  ],
+  "total_elapsed_sec": 573.8,
+  "mean_pairwise_residual_r": 0.004846977406332334,
+  "replicates": [
+    {
+      "seed": 1,
+      "elapsed_sec": 573.1,
+      "n_up": 3928,
+      "n_down": 135,
+      "top_up": [
+        "CCL4",
+        "CCL3",
+        "IFNG",
+        "CCL4L2",
+        "FTL",
+        "NKG7",
+        "CCL5",
+        "IFITM1",
+        "IFI44L",
+        "ISG15",
+        "IFI6",
+        "MT2A",
+        "CD38",
+        "CST7",
+        "ISG20"
+      ],
+      "top_down": [
+        "HBB",
+        "EEF2",
+        "RPL4",
+        "RPL13A",
+        "EIF4B",
+        "MYH9",
+        "RPL3",
+        "PABPC1",
+        "TXNIP",
+        "TCF7",
+        "RPL13",
+        "RPL5",
+        "S1PR1",
+        "TPT1",
+        "RPS6"
+      ]
+    },
+    {
+      "seed": 2,
+      "elapsed_sec": 0.6,
+      "n_up": 2,
+      "n_down": 0,
+      "top_up": [
+        "NPR3",
+        "SAT1"
+      ],
+      "top_down": []
+    }
+  ]
+}

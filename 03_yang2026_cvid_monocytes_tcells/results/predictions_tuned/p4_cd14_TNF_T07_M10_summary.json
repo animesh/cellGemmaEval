@@ -1,0 +1,301 @@
+{
+  "cond": "cd14_TNF",
+  "temp": 0.7,
+  "M": 10,
+  "elapsed_sec": 596.0,
+  "run_name": "p4_cd14_TNF_T07_M10",
+  "n_draws": 10,
+  "mean_pairwise_residual_r": 0.15221403067872508,
+  "draws": [
+    {
+      "draw": 1,
+      "n_up": 1019,
+      "n_down": 1020,
+      "top_up": [
+        "IFI30",
+        "TYROBP",
+        "MFSD1",
+        "SLC38A6",
+        "CDV3",
+        "ARHGAP10",
+        "SPEN",
+        "AKAP9",
+        "CHD9",
+        "PPP1R21"
+      ],
+      "top_down": [
+        "EEF2",
+        "MYH9",
+        "GAPDH",
+        "TNFRSF1B",
+        "PPT1",
+        "ITGB2",
+        "S100A9",
+        "SRGN",
+        "MSN",
+        "CDC42"
+      ]
+    },
+    {
+      "draw": 2,
+      "n_up": 1918,
+      "n_down": 119,
+      "top_up": [
+        "TYROBP",
+        "MRC1",
+        "EPSTI1",
+        "RSAD2",
+        "IFIT2",
+        "IFIH1",
+        "PARP14",
+        "OAS3",
+        "IFI44L",
+        "IFI44"
+      ],
+      "top_down": [
+        "EEF2",
+        "MYH9",
+        "LSP1",
+        "RPL13A",
+        "MSN",
+        "JUNB",
+        "CFD",
+        "RHOB",
+        "HSPA1A",
+        "PLEKHO2"
+      ]
+    },
+    {
+      "draw": 3,
+      "n_up": 1021,
+      "n_down": 1024,
+      "top_up": [
+        "IFI30",
+        "TYROBP",
+        "FUCA1",
+        "MS4A6E",
+        "MMP9",
+        "NPL",
+        "DMXL2",
+        "CD84",
+        "ADAMDEC1",
+        "LACC1"
+      ],
+      "top_down": [
+        "EEF2",
+        "MYH9",
+        "GAPDH",
+        "EEF1A1",
+        "STX11",
+        "TNFSF10",
+        "ITGB2",
+        "TPT1",
+        "PLEKHO2",
+        "RPS4X"
+      ]
+    },
+    {
+      "draw": 4,
+      "n_up": 1937,
+      "n_down": 95,
+      "top_up": [
+        "IFI30",
+        "TYROBP",
+        "RGL1",
+        "EPSTI1",
+        "IFIT2",
+        "IFI44",
+        "IFI44L",
+        "RSAD2",
+        "IFI6",
+        "IFIT1"
+      ],
+      "top_down": [
+        "EEF2",
+        "MYH9",
+        "GAPDH",
+        "JUNB",
+        "EGR1",
+        "CDC42",
+        "TPT1",
+        "RPL8",
+        "FOS",
+        "ALDOA"
+      ]
+    },
+    {
+      "draw": 5,
+      "n_up": 1599,
+      "n_down": 443,
+      "top_up": [
+        "IFI30",
+        "TYROBP",
+        "NPL",
+        "MFSD1",
+        "AKAP9",
+        "MEF2A",
+        "KIAA0232",
+        "PDXDC1",
+        "ARRDC3",
+        "ARL15"
+      ],
+      "top_down": [
+        "EEF2",
+        "GAPDH",
+        "MYH9",
+        "MSN",
+        "CDC42",
+        "MNDA",
+        "PPT1",
+        "S100A9",
+        "ITGB2",
+        "FLNA"
+      ]
+    },
+    {
+      "draw": 6,
+      "n_up": 1024,
+      "n_down": 1024,
+      "top_up": [
+        "TYROBP",
+        "NRP1",
+        "ARHGAP10",
+        "IFI30",
+        "CDV3",
+        "ALCAM",
+        "SAMSN1",
+        "RB1",
+        "MFSD1",
+        "ARPC5"
+      ],
+      "top_down": [
+        "EEF2",
+        "MYH9",
+        "RPL13A",
+        "JUNB",
+        "EEF1A1",
+        "PLEC",
+        "MYD88",
+        "GRK2",
+        "PSAP",
+        "RPL8"
+      ]
+    },
+    {
+      "draw": 7,
+      "n_up": 1937,
+      "n_down": 107,
+      "top_up": [
+        "TYROBP",
+        "MRC1",
+        "IFI30",
+        "EPSTI1",
+        "IFI44L",
+        "IFI6",
+        "IFIT2",
+        "IFI44",
+        "RSAD2",
+        "OAS3"
+      ],
+      "top_down": [
+        "EEF2",
+        "MYH9",
+        "GAPDH",
+        "JUNB",
+        "RPL13A",
+        "MSN",
+        "LSP1",
+        "EEF1A1",
+        "PABPC1",
+        "TPT1"
+      ]
+    },
+    {
+      "draw": 8,
+      "n_up": 1919,
+      "n_down": 100,
+      "top_up": [
+        "TYROBP",
+        "IFI30",
+        "RBPJ",
+        "MRC1",
+        "NRP1",
+        "CTSB",
+        "SPRED1",
+        "CDV3",
+        "JAKMIP2",
+        "CCDC18"
+      ],
+      "top_down": [
+        "EEF2",
+        "MYH9",
+        "PSAP",
+        "PABPC1",
+        "RPL13A",
+        "JUNB",
+        "ITGB2",
+        "MSN",
+        "EEF1A1",
+        "S100A9"
+      ]
+    },
+    {
+      "draw": 9,
+      "n_up": 1676,
+      "n_down": 359,
+      "top_up": [
+        "IFI30",
+        "MFSD1",
+        "MEF2A",
+        "CDV3",
+        "KIAA0232",
+        "ARRDC3",
+        "VPS8",
+        "PDXDC1",
+        "AKAP9",
+        "KMT2C"
+      ],
+      "top_down": [
+        "EEF2",
+        "MYH9",
+        "GAPDH",
+        "RPL8",
+        "CDC42",
+        "MSN",
+        "S100A9",
+        "PLEC",
+        "APOBR",
+        "ITGB2"
+      ]
+    },
+    {
+      "draw": 10,
+      "n_up": 1023,
+      "n_down": 1024,
+      "top_up": [
+        "TYROBP",
+        "RGL1",
+        "IFI30",
+        "IFI6",
+        "IFI44",
+        "IFIT2",
+        "EPSTI1",
+        "IFI44L",
+        "RSAD2",
+        "OAS3"
+      ],
+      "top_down": [
+        "EEF2",
+        "MYH9",
+        "JUNB",
+        "EGR1",
+        "GRK2",
+        "EIF4EBP2",
+        "RPL8",
+        "SORL1",
+        "EEF1A1",
+        "FOS"
+      ]
+    }
+  ]
+}

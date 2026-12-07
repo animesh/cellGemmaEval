@@ -1,0 +1,156 @@
+{
+  "cond": "pmx_rich",
+  "temp": 0.3,
+  "M": 5,
+  "elapsed_sec": 62.3,
+  "run_name": "p1_pmx_rich_T03_M5",
+  "n_draws": 5,
+  "mean_pairwise_residual_r": 0.8536271637633961,
+  "draws": [
+    {
+      "draw": 1,
+      "n_up": 306,
+      "n_down": 121,
+      "top_up": [
+        "TNIP1",
+        "BIRC2",
+        "HNRNPA1",
+        "NACA",
+        "EEF1A1",
+        "NPM1",
+        "GOLGA4",
+        "EEF2",
+        "RPL4",
+        "HSP90AB1"
+      ],
+      "top_down": [
+        "VCL",
+        "ZBTB20",
+        "EGR1",
+        "CD55",
+        "OSMR",
+        "TFPI",
+        "RAI14",
+        "ZFP36L1",
+        "NPC1",
+        "RSPO3"
+      ]
+    },
+    {
+      "draw": 2,
+      "n_up": 282,
+      "n_down": 121,
+      "top_up": [
+        "TNIP1",
+        "SAMD4A",
+        "NAV2",
+        "GOLGA4",
+        "EEF1A1",
+        "EEF2",
+        "SUPT5H",
+        "NACA",
+        "NPM1",
+        "HNRNPA1"
+      ],
+      "top_down": [
+        "VCL",
+        "IGFBP4",
+        "EGR1",
+        "ZBTB20",
+        "CD55",
+        "ZFP36L1",
+        "OSMR",
+        "RAI14",
+        "RSPO3",
+        "EHBP1"
+      ]
+    },
+    {
+      "draw": 3,
+      "n_up": 286,
+      "n_down": 121,
+      "top_up": [
+        "TNIP1",
+        "SAMD4A",
+        "EEF1A1",
+        "NACA",
+        "EEF2",
+        "GOLGA4",
+        "HNRNPA1",
+        "RPL4",
+        "HSP90AB1",
+        "NPM1"
+      ],
+      "top_down": [
+        "VCL",
+        "IGFBP4",
+        "ZBTB20",
+        "EGR1",
+        "CD55",
+        "OSMR",
+        "ZFP36L1",
+        "ZC3H12C",
+        "RSPO3",
+        "RAI14"
+      ]
+    },
+    {
+      "draw": 4,
+      "n_up": 249,
+      "n_down": 102,
+      "top_up": [
+        "TNIP1",
+        "HNRNPA1",
+        "NACA",
+        "EEF1A1",
+        "RPL4",
+        "EEF2",
+        "GOLGA4",
+        "NPM1",
+        "RPL23",
+        "HSP90AB1"
+      ],
+      "top_down": [
+        "VCL",
+        "ZBTB20",
+        "EGR1",
+        "CD55",
+        "ZFP36L1",
+        "OSMR",
+        "IGFBP4",
+        "EXT1",
+        "RSPO3",
+        "ZC3H12C"
+      ]
+    },
+    {
+      "draw": 5,
+      "n_up": 304,
+      "n_down": 121,
+      "top_up": [
+        "TNIP1",
+        "SAMD4A",
+        "EEF1A1",
+        "GOLGA4",
+        "HNRNPA1",
+        "EEF2",
+        "NACA",
+        "NPM1",
+        "HELZ",
+        "RPL4"
+      ],
+      "top_down": [
+        "VCL",
+        "IGFBP4",
+        "ZBTB20",
+        "EGR1",
+        "CD55",
+        "OSMR",
+        "ZFP36L1",
+        "EXT1",
+        "RAI14",
+        "ZC3H12C"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "condition": "cd14_IFNA2",
+  "seeds": [
+    1,
+    2
+  ],
+  "total_elapsed_sec": 1159.1,
+  "mean_pairwise_residual_r": 0.5653575625762591,
+  "replicates": [
+    {
+      "seed": 1,
+      "elapsed_sec": 580.9,
+      "n_up": 2047,
+      "n_down": 2048,
+      "top_up": [
+        "IFI27",
+        "CXCL10",
+        "ISG15",
+        "IFI6",
+        "APOBEC3A",
+        "IFITM3",
+        "GBP1",
+        "IFI30",
+        "CCL2",
+        "HLA-A",
+        "TNFSF10",
+        "IFIT3",
+        "RSAD2",
+        "IFIT2",
+        "GBP5"
+      ],
+      "top_down": [
+        "EEF2",
+        "MSN",
+        "PABPC1",
+        "VCAN",
+        "CORO1A",
+        "RPL4",
+        "SERPINA1",
+        "CD93",
+        "MYH9",
+        "LCP1",
+        "RPL23",
+        "CSDE1",
+        "ITGAM",
+        "TKT",
+        "RPL13A"
+      ]
+    },
+    {
+      "seed": 2,
+      "elapsed_sec": 578.1,
+      "n_up": 2047,
+      "n_down": 2047,
+      "top_up": [
+        "IFI27",
+        "CXCL10",
+        "CCL2",
+        "IFI30",
+        "GBP5",
+        "GBP1",
+        "IFI6",
+        "ISG15",
+        "IFITM3",
+        "HLA-A",
+        "IFIT3",
+        "RSAD2",
+        "TNFSF10",
+        "IFIH1",
+        "IFIT2"
+      ],
+      "top_down": [
+        "VCAN",
+        "EEF2",
+        "MYH9",
+        "CD93",
+        "PABPC1",
+        "MSN",
+        "ITGAM",
+        "FLNA",
+        "LRP1",
+        "CORO1A",
+        "SERPINA1",
+        "RPS17",
+        "LCP1",
+        "FGR",
+        "RPL13A"
+      ]
+    }
+  ]
+}

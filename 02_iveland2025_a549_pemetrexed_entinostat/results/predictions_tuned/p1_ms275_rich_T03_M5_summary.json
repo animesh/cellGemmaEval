@@ -1,0 +1,156 @@
+{
+  "cond": "ms275_rich",
+  "temp": 0.3,
+  "M": 5,
+  "elapsed_sec": 299.9,
+  "run_name": "p1_ms275_rich_T03_M5",
+  "n_draws": 5,
+  "mean_pairwise_residual_r": 0.6802846024507121,
+  "draws": [
+    {
+      "draw": 1,
+      "n_up": 1023,
+      "n_down": 1024,
+      "top_up": [
+        "GPI",
+        "TNFRSF10D",
+        "PFKFB3",
+        "SLC6A6",
+        "SMAD3",
+        "RB1CC1",
+        "CBLB",
+        "SPTBN1",
+        "PLOD2",
+        "P4HA1"
+      ],
+      "top_down": [
+        "TM4SF1",
+        "SP100",
+        "SAT1",
+        "ZSWIM6",
+        "TPM1",
+        "EXT1",
+        "VCL",
+        "PAPPA",
+        "PTGS2",
+        "MYO10"
+      ]
+    },
+    {
+      "draw": 2,
+      "n_up": 1024,
+      "n_down": 1024,
+      "top_up": [
+        "GPI",
+        "SLC6A6",
+        "PFKFB3",
+        "PABPC1",
+        "EEF2",
+        "RB1CC1",
+        "SUPT5H",
+        "P4HA1",
+        "SMAD3",
+        "SPTBN1"
+      ],
+      "top_down": [
+        "TM4SF1",
+        "SAT1",
+        "SP100",
+        "ZSWIM6",
+        "VCL",
+        "TPM1",
+        "MYO10",
+        "EXT1",
+        "HMGA2",
+        "EGR1"
+      ]
+    },
+    {
+      "draw": 3,
+      "n_up": 289,
+      "n_down": 512,
+      "top_up": [
+        "GPI",
+        "SLC6A6",
+        "PFKFB3",
+        "SMAD3",
+        "RB1CC1",
+        "ARHGAP26",
+        "PLOD2",
+        "SPTBN1",
+        "P4HA1",
+        "EEF2"
+      ],
+      "top_down": [
+        "TM4SF1",
+        "SAT1",
+        "SP100",
+        "TPM1",
+        "ZSWIM6",
+        "RICTOR",
+        "EXT1",
+        "MYO10",
+        "VCL",
+        "PITPNC1"
+      ]
+    },
+    {
+      "draw": 4,
+      "n_up": 240,
+      "n_down": 319,
+      "top_up": [
+        "GPI",
+        "TNFRSF10D",
+        "SLC6A6",
+        "PFKFB3",
+        "P4HA1",
+        "EEF2",
+        "SPTBN1",
+        "RB1CC1",
+        "PLOD2",
+        "SMAD3"
+      ],
+      "top_down": [
+        "TM4SF1",
+        "SAT1",
+        "ZSWIM6",
+        "SP100",
+        "VCL",
+        "MYO10",
+        "RICTOR",
+        "EXT1",
+        "TPM1",
+        "HMGA2"
+      ]
+    },
+    {
+      "draw": 5,
+      "n_up": 205,
+      "n_down": 278,
+      "top_up": [
+        "GPI",
+        "TNFRSF10D",
+        "PFKFB3",
+        "SLC6A6",
+        "SMAD3",
+        "PLOD2",
+        "P4HA1",
+        "RB1CC1",
+        "SPTBN1",
+        "EEF2"
+      ],
+      "top_down": [
+        "TM4SF1",
+        "ZSWIM6",
+        "SP100",
+        "SAT1",
+        "TPM1",
+        "RICTOR",
+        "EXT1",
+        "VCL",
+        "MYO10",
+        "PITPNC1"
+      ]
+    }
+  ]
+}

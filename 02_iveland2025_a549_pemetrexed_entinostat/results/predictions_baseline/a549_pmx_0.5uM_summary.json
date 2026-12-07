@@ -1,0 +1,92 @@
+{
+  "condition": "a549_pmx_0.5uM",
+  "perturbation_text": "Drug name: Pemetrexed\nDrug SMILES: C1=CC(=CC=C1CCC2=CNC3=C2C(=O)NC(=N3)N)C(=O)N[C@@H](CCC(=O)O)C(=O)O\nConcentration: 0.5 uM",
+  "seeds": [
+    1,
+    2
+  ],
+  "total_elapsed_sec": 102.0,
+  "mean_pairwise_residual_r": 0.7884111580539369,
+  "replicates": [
+    {
+      "seed": 1,
+      "elapsed_sec": 57.0,
+      "n_up": 258,
+      "n_down": 121,
+      "top_up": [
+        "TNIP1",
+        "SAMD4A",
+        "HNRNPA1",
+        "EEF2",
+        "NACA",
+        "MTR",
+        "CIB1",
+        "GOLGA4",
+        "PABPC1",
+        "YEATS2",
+        "EEF1A1",
+        "RPL23",
+        "NPM1",
+        "BNIP3L",
+        "PCBP2"
+      ],
+      "top_down": [
+        "VCL",
+        "ZBTB20",
+        "MAML3",
+        "IGFBP4",
+        "RAI14",
+        "CD55",
+        "RFFL",
+        "EGR1",
+        "ZFP36L1",
+        "ZC3H12C",
+        "TMSB10",
+        "RSPO3",
+        "BACH1",
+        "OSMR",
+        "TFPI"
+      ]
+    },
+    {
+      "seed": 2,
+      "elapsed_sec": 44.8,
+      "n_up": 247,
+      "n_down": 69,
+      "top_up": [
+        "EEF1A1",
+        "TNIP1",
+        "RPL4",
+        "NACA",
+        "HSP90AB1",
+        "HNRNPA1",
+        "GOLGA4",
+        "PLEC",
+        "PABPC1",
+        "SUPT5H",
+        "CNBP",
+        "RPL23",
+        "BIRC2",
+        "RPS2",
+        "EEF2"
+      ],
+      "top_down": [
+        "VCL",
+        "ZBTB20",
+        "IGFBP4",
+        "EGR1",
+        "ZFP36L1",
+        "CD55",
+        "OSMR",
+        "EHBP1",
+        "NPC1",
+        "FNDC3A",
+        "ZC3H12C",
+        "RSPO3",
+        "ERN1",
+        "BMERB1",
+        "RAI14"
+      ]
+    }
+  ]
+}

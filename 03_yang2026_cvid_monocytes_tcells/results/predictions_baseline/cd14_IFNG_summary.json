@@ -1,0 +1,91 @@
+{
+  "condition": "cd14_IFNG",
+  "seeds": [
+    1,
+    2
+  ],
+  "total_elapsed_sec": 1159.6,
+  "mean_pairwise_residual_r": 0.4736901917323373,
+  "replicates": [
+    {
+      "seed": 1,
+      "elapsed_sec": 578.9,
+      "n_up": 2047,
+      "n_down": 2046,
+      "top_up": [
+        "CXCL10",
+        "CXCL9",
+        "TXN",
+        "GBP1",
+        "HLA-DPA1",
+        "GBP5",
+        "IFI27",
+        "IFI6",
+        "IFIT2",
+        "CXCL11",
+        "IDO1",
+        "ISG15",
+        "RSAD2",
+        "HLA-A",
+        "SERPING1"
+      ],
+      "top_down": [
+        "S100A9",
+        "S100A8",
+        "VCAN",
+        "CORO1A",
+        "TKT",
+        "TNFRSF1B",
+        "CD14",
+        "PABPC1",
+        "MYH9",
+        "TGFBI",
+        "FOS",
+        "CD93",
+        "CDC42",
+        "CSF1R",
+        "AP1S2"
+      ]
+    },
+    {
+      "seed": 2,
+      "elapsed_sec": 580.5,
+      "n_up": 2048,
+      "n_down": 2046,
+      "top_up": [
+        "CXCL9",
+        "CXCL10",
+        "HLA-DPA1",
+        "TXN",
+        "GBP1",
+        "IDO1",
+        "GBP5",
+        "HLA-A",
+        "IFI27",
+        "SLAMF7",
+        "SERPING1",
+        "CXCL11",
+        "IFI30",
+        "MT2A",
+        "IFI6"
+      ],
+      "top_down": [
+        "S100A8",
+        "VCAN",
+        "CORO1A",
+        "S100A9",
+        "TNFRSF1B",
+        "TKT",
+        "PABPC1",
+        "MSN",
+        "CD14",
+        "CD93",
+        "MYH9",
+        "COTL1",
+        "CSF1R",
+        "TGFBI",
+        "LRP1"
+      ]
+    }
+  ]
+}

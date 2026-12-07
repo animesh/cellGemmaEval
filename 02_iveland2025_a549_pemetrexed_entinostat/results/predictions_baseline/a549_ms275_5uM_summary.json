@@ -1,0 +1,92 @@
+{
+  "condition": "a549_ms275_5uM",
+  "perturbation_text": "Drug name: Entinostat\nDrug SMILES: C1=CC=C(C(=C1)N)NC(=O)C2=CC=C(C=C2)CNC(=O)OCC3=CN=CC=C3\nConcentration: 5.0 uM",
+  "seeds": [
+    1,
+    2
+  ],
+  "total_elapsed_sec": 678.7,
+  "mean_pairwise_residual_r": 0.4446777274971124,
+  "replicates": [
+    {
+      "seed": 1,
+      "elapsed_sec": 580.1,
+      "n_up": 2048,
+      "n_down": 2048,
+      "top_up": [
+        "SLC6A6",
+        "GPI",
+        "ARHGAP26",
+        "HSPA8",
+        "SUPT5H",
+        "PFKFB3",
+        "PLOD2",
+        "RB1CC1",
+        "PABPC1",
+        "HSP90B1",
+        "EEF1A1",
+        "SMAD3",
+        "SPTBN1",
+        "NPM1",
+        "EIF4B"
+      ],
+      "top_down": [
+        "TM4SF1",
+        "SAT1",
+        "ZSWIM6",
+        "VCL",
+        "SP100",
+        "MCL1",
+        "EXT1",
+        "RICTOR",
+        "MYO10",
+        "RHCG",
+        "ERN1",
+        "LAMC2",
+        "PITPNC1",
+        "CACNA2D1",
+        "TPM1"
+      ]
+    },
+    {
+      "seed": 2,
+      "elapsed_sec": 98.5,
+      "n_up": 422,
+      "n_down": 274,
+      "top_up": [
+        "MDM2",
+        "TNFRSF10D",
+        "RB1CC1",
+        "PFKFB3",
+        "GPI",
+        "PABPC1",
+        "HSPD1",
+        "CBLB",
+        "EEF2",
+        "SUPT5H",
+        "SMAD3",
+        "FDXR",
+        "EIF4B",
+        "SLC6A6",
+        "RPL4"
+      ],
+      "top_down": [
+        "STC1",
+        "PITPNC1",
+        "SP100",
+        "TPM1",
+        "VCL",
+        "PAPPA",
+        "ZSWIM6",
+        "MCL1",
+        "PTGS2",
+        "MICAL2",
+        "TM4SF1",
+        "SAT1",
+        "EGR1",
+        "HMGA2",
+        "DUSP16"
+      ]
+    }
+  ]
+}

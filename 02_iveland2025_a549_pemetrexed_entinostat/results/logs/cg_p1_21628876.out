@@ -1,0 +1,40 @@
+Starting job 21628876 on gpu-12-7 on Saga at Thu Dec 3 11:08:15 CET 2026
+
+Loading CellGemma on GPU (Paper #1 A549)...
+Loaded on cuda:0.
+  [a549_pmx_0.5uM] seed=1: +258 up, -121 down (57.0s)
+  [a549_pmx_0.5uM] seed=2: +247 up, -69 down (44.8s)
+Saved a549_pmx_0.5uM_ensemble.tsv (rep r=0.7884111580539369)
+  [a549_ms275_5uM] seed=1: +2048 up, -2048 down (580.1s)
+  [a549_ms275_5uM] seed=2: +422 up, -274 down (98.5s)
+Saved a549_ms275_5uM_ensemble.tsv (rep r=0.4446777274971124)
+  [a549_pmx_ms275_combo] seed=1: +287 up, -162 down (63.6s)
+  [a549_pmx_ms275_combo] seed=2: +283 up, -147 down (61.0s)
+Saved a549_pmx_ms275_combo_ensemble.tsv (rep r=0.8189219978312897)
+  [a549_ung_ko] seed=1: +2048 up, -2048 down (581.0s)
+Saved a549_ung_ko_ensemble.tsv (rep r=None)
+PAPER #1 PREDICTIONS COMPLETE.
+
+Job 21628876 consumed 3.4 billing hours from project nn9036k.
+
+Submitted 2026-12-03T11:07:52; waited 23.0 seconds in the queue after becoming eligible to run.
+
+Requested wallclock time: 1.9 hours
+Elapsed wallclock time:   25.3 minutes
+
+Job exited normally.
+
+Task and CPU statistics:
+ID              CPUs  Tasks  CPU util                Start   Elapsed  Exit status
+21628876           4            0.0 %  2026-12-03T11:08:15  1518.0 s  0
+21628876.batch     4      1    24.6 %  2026-12-03T11:08:15  1518.0 s  0
+
+Used CPU time:   24.9 CPU minutes
+Unused CPU time: 1.3 CPU hours
+
+Memory statistics, in GiB:
+ID               Alloc   Usage
+21628876          48.0        
+21628876.batch    48.0     2.2
+
+Job 21628876 completed at Thu Dec 3 11:33:33 CET 2026

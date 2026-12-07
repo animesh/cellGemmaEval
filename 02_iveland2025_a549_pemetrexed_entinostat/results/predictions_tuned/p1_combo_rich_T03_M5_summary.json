@@ -1,0 +1,156 @@
+{
+  "cond": "combo_rich",
+  "temp": 0.3,
+  "M": 5,
+  "elapsed_sec": 55.0,
+  "run_name": "p1_combo_rich_T03_M5",
+  "n_draws": 5,
+  "mean_pairwise_residual_r": 0.7452872138261243,
+  "draws": [
+    {
+      "draw": 1,
+      "n_up": 242,
+      "n_down": 121,
+      "top_up": [
+        "EEF1A1",
+        "TNIP1",
+        "PLEC",
+        "NACA",
+        "MYH9",
+        "HNRNPA1",
+        "NCL",
+        "NPM1",
+        "KRT18",
+        "RPL4"
+      ],
+      "top_down": [
+        "VCL",
+        "CD55",
+        "SP100",
+        "EGR1",
+        "EXT1",
+        "TFPI",
+        "ZBTB20",
+        "ZFP36L1",
+        "PLSCR1",
+        "PTGS2"
+      ]
+    },
+    {
+      "draw": 2,
+      "n_up": 186,
+      "n_down": 99,
+      "top_up": [
+        "EEF1A1",
+        "TNIP1",
+        "GPI",
+        "PABPC1",
+        "YEATS2",
+        "GOLGA4",
+        "OGA",
+        "HELZ",
+        "UBE2O",
+        "HNRNPA1"
+      ],
+      "top_down": [
+        "VCL",
+        "CD55",
+        "SP100",
+        "EGR1",
+        "EXT1",
+        "PLSCR1",
+        "ZBTB20",
+        "TFPI",
+        "PTGS2",
+        "PARP14"
+      ]
+    },
+    {
+      "draw": 3,
+      "n_up": 266,
+      "n_down": 105,
+      "top_up": [
+        "RPL4",
+        "EEF1A1",
+        "TNIP1",
+        "NACA",
+        "PABPC1",
+        "NPM1",
+        "NCL",
+        "HNRNPA1",
+        "NAP1L1",
+        "SET"
+      ],
+      "top_down": [
+        "VCL",
+        "CD55",
+        "SP100",
+        "EGR1",
+        "ZBTB20",
+        "PLSCR1",
+        "EXT1",
+        "ZFP36L1",
+        "TFPI",
+        "PITPNC1"
+      ]
+    },
+    {
+      "draw": 4,
+      "n_up": 164,
+      "n_down": 121,
+      "top_up": [
+        "EEF1A1",
+        "TNIP1",
+        "RPL4",
+        "PFKFB3",
+        "GPI",
+        "HELZ",
+        "PABPC1",
+        "NPM1",
+        "BNIP3L",
+        "GOLGA4"
+      ],
+      "top_down": [
+        "VCL",
+        "CD55",
+        "SP100",
+        "EGR1",
+        "EXT1",
+        "PLSCR1",
+        "ZBTB20",
+        "RHCG",
+        "RSPO3",
+        "PARP14"
+      ]
+    },
+    {
+      "draw": 5,
+      "n_up": 246,
+      "n_down": 121,
+      "top_up": [
+        "EEF1A1",
+        "RPL4",
+        "GPI",
+        "TNIP1",
+        "HNRNPA1",
+        "PABPC1",
+        "NCL",
+        "NPM1",
+        "NACA",
+        "SET"
+      ],
+      "top_down": [
+        "VCL",
+        "CD55",
+        "SP100",
+        "EGR1",
+        "EXT1",
+        "TFPI",
+        "PTGS2",
+        "PARP14",
+        "PLSCR1",
+        "ZBTB20"
+      ]
+    }
+  ]
+}

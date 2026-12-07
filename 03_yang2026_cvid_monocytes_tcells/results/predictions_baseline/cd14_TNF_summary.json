@@ -1,0 +1,91 @@
+{
+  "condition": "cd14_TNF",
+  "seeds": [
+    1,
+    2
+  ],
+  "total_elapsed_sec": 1148.8,
+  "mean_pairwise_residual_r": 0.43997559776377704,
+  "replicates": [
+    {
+      "seed": 1,
+      "elapsed_sec": 575.4,
+      "n_up": 3632,
+      "n_down": 415,
+      "top_up": [
+        "RGL1",
+        "TFEC",
+        "DMXL2",
+        "QKI",
+        "ARHGAP10",
+        "COMMD10",
+        "FNIP1",
+        "ARL15",
+        "SNX29",
+        "CEPT1",
+        "PDLIM5",
+        "VPS8",
+        "COP1",
+        "KMT2C",
+        "TGFBR1"
+      ],
+      "top_down": [
+        "EEF2",
+        "MSN",
+        "RPL13A",
+        "GAPDH",
+        "S100A9",
+        "TPT1",
+        "RPL8",
+        "PPT1",
+        "ITGB2",
+        "NACA",
+        "RPL23",
+        "RPS17",
+        "RPS4X",
+        "S100A8",
+        "CD302"
+      ]
+    },
+    {
+      "seed": 2,
+      "elapsed_sec": 573.4,
+      "n_up": 3813,
+      "n_down": 247,
+      "top_up": [
+        "RGL1",
+        "DMXL2",
+        "TFEC",
+        "QKI",
+        "COMMD10",
+        "ARHGAP10",
+        "IFI44L",
+        "ARL15",
+        "CHD9",
+        "FNIP1",
+        "PHKB",
+        "CEPT1",
+        "KMT2C",
+        "PIKFYVE",
+        "BACH1"
+      ],
+      "top_down": [
+        "EEF2",
+        "RPL13A",
+        "MYH9",
+        "GAPDH",
+        "PPT1",
+        "RPL23",
+        "PABPC1",
+        "MSN",
+        "CD302",
+        "TPT1",
+        "ITGB2",
+        "CST3",
+        "RPL8",
+        "S100A9",
+        "JUNB"
+      ]
+    }
+  ]
+}

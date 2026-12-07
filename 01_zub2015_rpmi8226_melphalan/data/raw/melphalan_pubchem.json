@@ -1,0 +1,12 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 460612,
+        "MolecularFormula": "C13H18Cl2N2O2",
+        "SMILES": "C1=CC(=CC=C1C[C@@H](C(=O)O)N)N(CCCl)CCCl",
+        "ConnectivitySMILES": "C1=CC(=CC=C1CC(C(=O)O)N)N(CCCl)CCCl"
+      }
+    ]
+  }
+}

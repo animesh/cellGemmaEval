@@ -1,0 +1,156 @@
+{
+  "cond": "cd14_TRIPLE",
+  "temp": 0.3,
+  "M": 5,
+  "elapsed_sec": 299.9,
+  "run_name": "p4_cd14_TRIPLE_T03_M5",
+  "n_draws": 5,
+  "mean_pairwise_residual_r": 0.5442101864248932,
+  "draws": [
+    {
+      "draw": 1,
+      "n_up": 1024,
+      "n_down": 1024,
+      "top_up": [
+        "CXCL10",
+        "CXCL9",
+        "GBP5",
+        "GBP1",
+        "IFI27",
+        "HLA-DPA1",
+        "CALHM6",
+        "IFI6",
+        "HLA-A",
+        "LAP3"
+      ],
+      "top_down": [
+        "S100A9",
+        "TNFRSF1B",
+        "VCAN",
+        "CD14",
+        "MYH9",
+        "PABPC1",
+        "CORO1A",
+        "EEF2",
+        "TKT",
+        "CD93"
+      ]
+    },
+    {
+      "draw": 2,
+      "n_up": 1024,
+      "n_down": 1024,
+      "top_up": [
+        "CXCL10",
+        "CXCL9",
+        "IFI27",
+        "GBP1",
+        "GBP5",
+        "HLA-DPA1",
+        "CALHM6",
+        "IFI6",
+        "SERPING1",
+        "HLA-A"
+      ],
+      "top_down": [
+        "S100A9",
+        "TNFRSF1B",
+        "VCAN",
+        "CD14",
+        "MYH9",
+        "TKT",
+        "PABPC1",
+        "CORO1A",
+        "CD93",
+        "LRP1"
+      ]
+    },
+    {
+      "draw": 3,
+      "n_up": 1023,
+      "n_down": 1024,
+      "top_up": [
+        "CXCL10",
+        "CXCL9",
+        "IFI27",
+        "GBP1",
+        "GBP5",
+        "HLA-DPA1",
+        "CALHM6",
+        "IFI6",
+        "MT2A",
+        "IFI30"
+      ],
+      "top_down": [
+        "S100A9",
+        "TNFRSF1B",
+        "VCAN",
+        "TKT",
+        "MYH9",
+        "CD14",
+        "PABPC1",
+        "CORO1A",
+        "EEF2",
+        "CD93"
+      ]
+    },
+    {
+      "draw": 4,
+      "n_up": 1023,
+      "n_down": 1024,
+      "top_up": [
+        "CXCL10",
+        "CXCL9",
+        "GBP5",
+        "GBP1",
+        "IFI27",
+        "HLA-DPA1",
+        "IFI6",
+        "LAP3",
+        "HLA-A",
+        "CALHM6"
+      ],
+      "top_down": [
+        "S100A9",
+        "TNFRSF1B",
+        "VCAN",
+        "CORO1A",
+        "TKT",
+        "MYH9",
+        "CD14",
+        "PABPC1",
+        "CD93",
+        "LRP1"
+      ]
+    },
+    {
+      "draw": 5,
+      "n_up": 1024,
+      "n_down": 1024,
+      "top_up": [
+        "CXCL10",
+        "CXCL9",
+        "IFI27",
+        "GBP1",
+        "GBP5",
+        "HLA-DPA1",
+        "IFI6",
+        "CALHM6",
+        "IFI30",
+        "HLA-A"
+      ],
+      "top_down": [
+        "S100A9",
+        "TNFRSF1B",
+        "VCAN",
+        "MYH9",
+        "CD14",
+        "PABPC1",
+        "CORO1A",
+        "EEF2",
+        "TKT",
+        "CD93"
+      ]
+    }
+  ]
+}

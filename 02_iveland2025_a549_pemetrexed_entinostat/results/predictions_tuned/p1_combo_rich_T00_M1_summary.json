@@ -1,0 +1,40 @@
+{
+  "cond": "combo_rich",
+  "temp": 0.0,
+  "M": 1,
+  "elapsed_sec": 42.6,
+  "run_name": "p1_combo_rich_T00_M1",
+  "n_draws": 1,
+  "mean_pairwise_residual_r": null,
+  "draws": [
+    {
+      "draw": 1,
+      "n_up": 182,
+      "n_down": 121,
+      "top_up": [
+        "EEF1A1",
+        "TNIP1",
+        "RPL4",
+        "NACA",
+        "HNRNPA1",
+        "NCL",
+        "NPM1",
+        "PABPC1",
+        "SET",
+        "KRT18"
+      ],
+      "top_down": [
+        "VCL",
+        "CD55",
+        "SP100",
+        "EGR1",
+        "EXT1",
+        "PLSCR1",
+        "ZBTB20",
+        "PARP14",
+        "TFPI",
+        "PTGS2"
+      ]
+    }
+  ]
+}

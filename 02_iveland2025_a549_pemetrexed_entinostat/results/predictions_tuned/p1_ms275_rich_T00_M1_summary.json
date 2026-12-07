@@ -1,0 +1,40 @@
+{
+  "cond": "ms275_rich",
+  "temp": 0.0,
+  "M": 1,
+  "elapsed_sec": 279.9,
+  "run_name": "p1_ms275_rich_T00_M1",
+  "n_draws": 1,
+  "mean_pairwise_residual_r": null,
+  "draws": [
+    {
+      "draw": 1,
+      "n_up": 1024,
+      "n_down": 1024,
+      "top_up": [
+        "GPI",
+        "PFKFB3",
+        "SLC6A6",
+        "PLOD2",
+        "SMAD3",
+        "SPTBN1",
+        "RB1CC1",
+        "P4HA1",
+        "EEF2",
+        "PABPC1"
+      ],
+      "top_down": [
+        "TM4SF1",
+        "SAT1",
+        "ZSWIM6",
+        "SP100",
+        "TPM1",
+        "RICTOR",
+        "EXT1",
+        "VCL",
+        "MYO10",
+        "EGR1"
+      ]
+    }
+  ]
+}
